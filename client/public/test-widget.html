@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat Widget Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+        .status {
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        .success { background: #d4edda; color: #155724; }
+        .info { background: #d1ecf1; color: #0c5460; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🤖 Chat Widget Test Page</h1>
+        <div class="status info">
+            This page tests your AI chat widget. The blue chat button should appear in the bottom-right corner.
+        </div>
+        <div class="status success">
+            ✅ Widget Loading...
+        </div>
+        
+        <h2>Instructions:</h2>
+        <ol>
+            <li>Look for the blue chat button in the bottom-right corner</li>
+            <li>Click it to open the chat window</li>
+            <li>Type "hello" and press enter</li>
+            <li>Wait for the AI response</li>
+        </ol>
+
+        <h2>Your Business Info:</h2>
+        <p><strong>Business:</strong> Liaqat's Business</p>
+        <p><strong>OpenAI API Key:</strong> Configured ✅</p>
+        <p><strong>Knowledge Documents:</strong> 2 documents available</p>
+    </div>
+
+    <!-- Chat Widget Embed Code -->
+    <div id="chatbot-531f01a7-c7b2-4570-9990-bef5e4332888"></div>
+    <script>
+      (function() {
+        var script = document.createElement('script');
+        script.src = 'https://14d2ba21-4abf-4772-b4b4-dbaf6e5db8ad-00-2c1hg7v23sqer.picard.replit.dev/widget/531f01a7-c7b2-4570-9990-bef5e4332888.js';
+        script.async = true;
+        script.onload = function() {
+          console.log('✅ Widget script loaded successfully');
+        };
+        script.onerror = function() {
+          console.error('❌ Failed to load widget script');
+        };
+        document.head.appendChild(script);
+      })();
+    </script>
+
+    <script>
+      // Add debug logging for WebSocket
+      setTimeout(() => {
+        console.log('🔍 Checking for WebSocket connections...');
+        if (window.WebSocket) {
+          console.log('✅ WebSocket is supported');
+        } else {
+          console.error('❌ WebSocket not supported');
+        }
+      }, 2000);
+    </script>
+</body>
+</html>
